@@ -50,28 +50,28 @@ function Rivals() {
             </h2>
           </div>
 
-          {/* Character art: stacked in-flow block below lg, absolute bleed from lg */}
-          <div className="pointer-events-none relative mx-auto h-60 w-full select-none sm:h-75 lg:absolute lg:-top-24 lg:right-0 lg:h-95 lg:w-120">
+          {/* Character art: snap-scroll row below lg, absolute fanned bleed from lg */}
+          <div className="hover-scrollbar relative mx-auto flex h-60 w-full snap-x snap-mandatory gap-6 overflow-x-auto select-none sm:h-75 lg:absolute lg:-top-24 lg:right-0 lg:block lg:h-95 lg:w-120 lg:snap-none lg:gap-0 lg:overflow-visible lg:pointer-events-none">
             <Image
               src={carmineCassette}
               alt=""
-              className="absolute inset-0 z-10 mx-auto h-60 w-auto -translate-x-96 object-contain sm:h-75 lg:h-95"
+              className="h-60 w-auto shrink-0 snap-start object-contain sm:h-75 lg:absolute lg:inset-0 lg:z-10 lg:mx-auto lg:h-95 lg:-translate-x-96"
             />
             <Image
               src={sonicTrailblazer}
               alt={s.featured_played_character}
-              className="absolute inset-0 z-20 mx-auto h-60 w-auto -translate-x-64 object-contain sm:h-75 lg:h-95"
+              className="h-60 w-auto shrink-0 snap-start object-contain sm:h-75 lg:absolute lg:inset-0 lg:z-20 lg:mx-auto lg:h-95 lg:-translate-x-64"
             />
             <Image
               src={radiantRadiance}
               alt=""
-              className="absolute inset-0 z-30 mx-auto h-60 w-auto -translate-x-32 object-contain sm:h-75 lg:h-95"
+              className="h-60 w-auto shrink-0 snap-start object-contain sm:h-75 lg:absolute lg:inset-0 lg:z-30 lg:mx-auto lg:h-95 lg:-translate-x-32"
             />
             <Image
               src={lunaSnow}
               alt=""
               priority
-              className="absolute inset-0 z-40 mx-auto h-60 w-auto object-contain sm:h-75 lg:h-95"
+              className="h-60 w-auto shrink-0 snap-start object-contain sm:h-75 lg:absolute lg:inset-0 lg:z-40 lg:mx-auto lg:h-95"
             />
           </div>
 
