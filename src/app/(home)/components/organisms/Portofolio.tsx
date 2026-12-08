@@ -35,6 +35,15 @@ const projects: Project[] = [
   },
   {
     no: "03",
+    title: "Portal Instansi & E-Learning",
+    kind: "Web App",
+    href: "https://alana0707.vercel.app/portofolio-c",
+    description:
+      "A frontend-only government agency portal with an LMS built in: course cohorts with sequential unlocking, a seek-guarded video tracker, timed quizzes with automatic remedial cycles, two-code webinar attendance, QR-verifiable e-certificates, and an audited admin panel with 2FA.",
+    tags: ["Next.js", "Recharts", "dnd-kit", "Vitest"],
+  },
+  {
+    no: "04",
     title: "Travel.id",
     kind: "Web App",
     href: "https://staging-booking-travel.vercel.app/",
