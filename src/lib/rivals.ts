@@ -1,6 +1,7 @@
 // Marvel Rivals stats — types, rank-icon mapping, formatters, and static fallback.
 // The fallback mirrors the Discord application-identities payload so the card
-// renders without a live token. See src/app/api/rivals/route.ts for live fetch.
+// renders without a live token (it is the last live snapshot). See
+// src/app/api/rivals/route.ts for the live fetch.
 
 export interface RivalsStats {
   username: string;
@@ -51,17 +52,19 @@ export function playtime(hours: number): string {
   return `${h}h ${m}m`;
 }
 
-// Empty fallback — shown only if the live Discord fetch is unavailable.
+// Last live snapshot (Discord response of 6 Sep 2026). Shown whenever the live
+// fetch is unavailable — e.g. an expired DISCORD_USER_TOKEN — so the card keeps
+// real numbers instead of dashes. Refresh it when you renew the token.
 export const RIVALS_FALLBACK: RivalsStats = {
-  username: "-",
-  season: "-",
-  rank_name: "-",
-  highest_rank: "-",
-  featured_played_character: "-",
-  playtime_hours: 0,
-  total_wins: 0,
-  total_games: 0,
-  total_kills: 0,
-  total_assists: 0,
-  total_deaths: 0,
+  username: "ARRARIAKU2",
+  season: "Season 9.5",
+  rank_name: "Diamond",
+  highest_rank: "GrandMaster",
+  featured_played_character: "Luna Snow",
+  playtime_hours: 468.79,
+  total_wins: 1539,
+  total_games: 2940,
+  total_kills: 40344,
+  total_assists: 31414,
+  total_deaths: 19158,
 };
