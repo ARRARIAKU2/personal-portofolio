@@ -52,19 +52,19 @@ export function playtime(hours: number): string {
   return `${h}h ${m}m`;
 }
 
-// Last live snapshot (Discord response of 6 Sep 2026). Shown whenever the live
+// Last live snapshot (Discord response of 8 Dec 2026). Shown whenever the live
 // fetch is unavailable — e.g. an expired DISCORD_USER_TOKEN — so the card keeps
 // real numbers instead of dashes. Refresh it when you renew the token.
 export const RIVALS_FALLBACK: RivalsStats = {
   username: "ARRARIAKU2",
-  season: "Season 9.5",
-  rank_name: "Diamond",
+  season: "Season 11.0",
+  rank_name: "Platinum",
   highest_rank: "GrandMaster",
   featured_played_character: "Luna Snow",
-  playtime_hours: 468.79,
-  total_wins: 1539,
-  total_games: 2940,
-  total_kills: 40344,
-  total_assists: 31414,
-  total_deaths: 19158,
+  playtime_hours: 488.16,
+  total_wins: 1614,
+  total_games: 3072,
+  total_kills: 42431,
+  total_assists: 33697,
+  total_deaths: 19843,
 };
