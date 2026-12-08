@@ -364,3 +364,83 @@ body {
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.556 0 0);
 }
+/* =========================================================================
+   Portal Instansi & E-Learning (portofolio-c) — scoped resets + helpers.
+   Everything lives under `.pc` so it never leaks into the other builds.
+   ========================================================================= */
+.pc {
+  --pc-bg: #f6f5f1;
+  --pc-ink: #14201f;
+  color: var(--pc-ink);
+  background-color: var(--pc-bg);
+  font-size: 15px;
+  line-height: 1.55;
+  font-weight: 400;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.pc p,
+.pc span,
+.pc a,
+.pc li,
+.pc label,
+.pc input,
+.pc textarea,
+.pc select,
+.pc button,
+.pc h1,
+.pc h2,
+.pc h3,
+.pc h4 {
+  text-transform: none;
+  letter-spacing: inherit;
+}
+
+.pc .font-mono,
+.pc code {
+  font-family: var(--font-pc-mono), ui-monospace, monospace;
+}
+
+/* Subtle batik-like dot grid used behind hero/section accents. */
+.pc-dots {
+  background-image: radial-gradient(color-mix(in srgb, #0f766e 18%, transparent) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.pc-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5d1 transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pc *,
+  .pc *::before,
+  .pc *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Certificate print view: A4 landscape, nothing but the certificate. */
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 0;
+  }
+  .pc-noprint {
+    display: none !important;
+  }
+  .pc {
+    background: #fff !important;
+  }
+  .pc-print-sheet {
+    box-shadow: none !important;
+    border: 0 !important;
+    width: 297mm !important;
+    max-width: none !important;
+    margin: 0 !important;
+  }
+}
